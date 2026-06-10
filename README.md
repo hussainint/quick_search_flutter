@@ -1,7 +1,9 @@
 # quick_search_flutter_web
 
-A **cmd+k style search overlay** for Flutter web — similar to Notion's search popup.  
-Drop it in, wire up a keyboard shortcut, and your users get instant, keyboard-navigable search.
+A **cmd+k style search overlay** for Flutter web — similar to Notion's search
+popup.\
+Drop it in, wire up a keyboard shortcut, and your users get instant,
+keyboard-navigable search.
 
 [![pub.dev](https://img.shields.io/badge/pub.dev-quick__search__flutter__web-blue)](https://pub.dev)
 [![license: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
@@ -51,7 +53,7 @@ SpotlightSearch(
 
 ## Wiring cmd+k keyboard shortcut
 
-The package does **not** register any global keyboard shortcuts internally.  
+The package does **not** register any global keyboard shortcuts internally.\
 Register your own handler in `initState` and call `controller.toggle()`:
 
 ```dart
@@ -79,7 +81,8 @@ void dispose() {
 }
 ```
 
-> **Tip — Windows / Linux:** swap `isMetaPressed` for `isControlPressed` to support Ctrl+K.
+> **Tip — Windows / Linux:** swap `isMetaPressed` for `isControlPressed` to
+> support Ctrl+K.
 
 ---
 
@@ -115,26 +118,26 @@ MaterialApp(
 
 All fields are **nullable** — unset fields fall back to ambient `Theme` values.
 
-| Field | Type | Default | Description |
-|---|---|---|---|
-| `overlayColor` | `Color?` | `Colors.black54` | Modal barrier color |
-| `surfaceColor` | `Color?` | `ColorScheme.surface` | Card background |
-| `surfaceElevation` | `double?` | `12` | Material shadow depth |
-| `borderRadius` | `BorderRadius?` | `circular(12)` | Card corner radius |
-| `inputTextStyle` | `TextStyle?` | — | Query text style |
-| `inputHintStyle` | `TextStyle?` | — | Placeholder text style |
-| `inputDecoration` | `InputDecoration?` | — | Full input decoration override |
-| `dividerColor` | `Color?` | `Colors.white12` | Line between input and results |
-| `itemHoverColor` | `Color?` | `Colors.white10` | Hovered tile background |
-| `selectedItemColor` | `Color?` | `primaryContainer` | Keyboard-selected tile background |
-| `titleStyle` | `TextStyle?` | — | Result title text style |
-| `subtitleStyle` | `TextStyle?` | — | Result subtitle text style |
-| `highlightStyle` | `TextStyle?` | `FontWeight.bold` | Matched-substring style |
-| `loadingIndicatorColor` | `Color?` | — | Spinner color |
-| `emptyStateWidget` | `Widget?` | `"No results"` text | Custom empty state widget |
-| `maxHeight` | `double?` | `360` | Max results list height (px) |
-| `width` | `double?` | `0.45` | Card width as fraction of screen (clamped 320–720 px) |
-| `animationDuration` | `Duration?` | `150ms` | Entry/exit animation duration |
+| Field                   | Type               | Default               | Description                                           |
+| ----------------------- | ------------------ | --------------------- | ----------------------------------------------------- |
+| `overlayColor`          | `Color?`           | `Colors.black54`      | Modal barrier color                                   |
+| `surfaceColor`          | `Color?`           | `ColorScheme.surface` | Card background                                       |
+| `surfaceElevation`      | `double?`          | `12`                  | Material shadow depth                                 |
+| `borderRadius`          | `BorderRadius?`    | `circular(12)`        | Card corner radius                                    |
+| `inputTextStyle`        | `TextStyle?`       | —                     | Query text style                                      |
+| `inputHintStyle`        | `TextStyle?`       | —                     | Placeholder text style                                |
+| `inputDecoration`       | `InputDecoration?` | —                     | Full input decoration override                        |
+| `dividerColor`          | `Color?`           | `Colors.white12`      | Line between input and results                        |
+| `itemHoverColor`        | `Color?`           | `Colors.white10`      | Hovered tile background                               |
+| `selectedItemColor`     | `Color?`           | `primaryContainer`    | Keyboard-selected tile background                     |
+| `titleStyle`            | `TextStyle?`       | —                     | Result title text style                               |
+| `subtitleStyle`         | `TextStyle?`       | —                     | Result subtitle text style                            |
+| `highlightStyle`        | `TextStyle?`       | `FontWeight.bold`     | Matched-substring style                               |
+| `loadingIndicatorColor` | `Color?`           | —                     | Spinner color                                         |
+| `emptyStateWidget`      | `Widget?`          | `"No results"` text   | Custom empty state widget                             |
+| `maxHeight`             | `double?`          | `360`                 | Max results list height (px)                          |
+| `width`                 | `double?`          | `0.45`                | Card width as fraction of screen (clamped 320–720 px) |
+| `animationDuration`     | `Duration?`        | `150ms`               | Entry/exit animation duration                         |
 
 ---
 
@@ -171,12 +174,14 @@ flutter run -d chrome
 
 ## Coming soon 🚀
 
-- **`groupBy` support** — divide results into labelled sections (e.g. "Pages", "Actions")
+- **`groupBy` support** — divide results into labelled sections (e.g. "Pages",
+  "Actions")
 - **Fuzzy search** — built-in fuzzy matching with score-based ranking
-- **`SpotlightSearchBar` trigger button** — a pre-built button widget that opens the overlay and displays the keyboard shortcut hint
+- **`SpotlightSearchBar` trigger button** — a pre-built button widget that opens
+  the overlay and displays the keyboard shortcut hint
 
 ---
 
 ## License
 
-MIT © 2024 Your Name
+MIT © 2026 Sarwer Hussain
