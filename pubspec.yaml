@@ -1,0 +1,20 @@
+name: quick_search_flutter_web
+description: A cmd+k style search overlay for Flutter web, similar to Notion's search popup. Supports static and async data sources with full ThemeExtension-based theming.
+version: 0.1.0
+homepage: https://github.com/yourusername/quick_search_flutter_web
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+  flutter: ">=3.10.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  # This package is a pure Dart/Flutter package, no plugin needed.
